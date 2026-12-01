@@ -1,0 +1,43 @@
+html.yhab-block-side,
+html.yhab-block-side body {
+  background-image: none !important;
+}
+
+html.yhab-block-side :is(
+  .kosim1,
+  .kosim2,
+  img[src*="/pic/TRUMP-LEFT.gif"],
+  img[src*="/pic/TRUMP-RIGHT.gif"]
+) {
+  display: none !important;
+}
+
+html.yhab-block-top :is(
+  a[href*="/threads/913558/"],
+  a[href*="/posts/10558247/"],
+  a[href*="steamaccounts_market_bot"],
+  a[href*="steaminventoryvalue.com/ru/auth/signup"][href*="utm_source=yhheader"]
+) {
+  display: none !important;
+}
+
+html.yhab-block-page :is(
+  .mobyaza,
+  .yhAdvertisingSection,
+  .yhAdvertisingList,
+  .yhAdvertisingLink,
+  iframe[title*="Рекламный баннер" i],
+  iframe[aria-label*="Рекламный баннер" i],
+  [role="region"][aria-label="Реклама" i],
+  [data-ad-client],
+  [data-ad-slot],
+  ins.adsbygoogle,
+  iframe[name^="google_ads"],
+  .siropuAds,
+  [class*="siropuAds"],
+  [id^="nodeDescription-"] a > img,
+  img[src*="/stz/111.jpg"],
+  img[src*="scr.ms/nVkUBgD0l7FIC73C7X72s6lNK9yXlmIB.gif"]
+) {
+  display: none !important;
+}

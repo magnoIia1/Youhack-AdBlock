@@ -1,0 +1,4 @@
+[
+  { "id": 101, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "/pic/TRUMP-LEFT.gif", "initiatorDomains": ["youhack.vip"], "resourceTypes": ["image"] } },
+  { "id": 102, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "/pic/TRUMP-RIGHT.gif", "initiatorDomains": ["youhack.vip"], "resourceTypes": ["image"] } }
+]

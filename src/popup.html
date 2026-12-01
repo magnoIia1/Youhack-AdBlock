@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouHack AdBlock</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <div class="heading">
+        <img class="brandmark" src="icons/youhack-logo.svg" alt="YouHack">
+        <div>
+          <h1>AdBlock</h1>
+          <p id="status">Проверка страницы…</p>
+        </div>
+      </div>
+
+      <label class="switch-row">
+        <span>Блокировать рекламу</span>
+        <input id="enabled" type="checkbox" checked>
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <div class="section-title">Отдельные зоны</div>
+      <div class="zone-list">
+        <label class="zone-row">
+          <span>Сверху</span>
+          <input id="topAds" type="checkbox" checked>
+          <span class="switch switch-small" aria-hidden="true"></span>
+        </label>
+        <label class="zone-row">
+          <span>На странице</span>
+          <input id="pageAds" type="checkbox" checked>
+          <span class="switch switch-small" aria-hidden="true"></span>
+        </label>
+      </div>
+
+      <div class="counter">
+        <strong id="count">0</strong>
+        <span>рекламных блоков скрыто</span>
+      </div>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

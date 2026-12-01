@@ -1,0 +1,76 @@
+{
+  "manifest_version": 3,
+  "name": "YouHack AdBlock",
+  "version": "1.5.3",
+  "description": "Блокирует рекламу на YouHack с отдельными настройками зон.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.youhack.vip/*",
+    "*://*.youhack.top/*",
+    "*://*.youhack.ru/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "YouHack AdBlock",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youhack.vip/*",
+        "*://*.youhack.top/*",
+        "*://*.youhack.ru/*"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "youhack_core_ads",
+        "enabled": true,
+        "path": "rules.json"
+      },
+      {
+        "id": "youhack_side_ads",
+        "enabled": true,
+        "path": "rules.side.json"
+      },
+      {
+        "id": "youhack_page_ads",
+        "enabled": true,
+        "path": "rules.page.json"
+      }
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "youhack-adblock@local",
+      "strict_min_version": "113.0"
+    }
+  }
+}
