@@ -13,6 +13,7 @@ html.yhab-block-side :is(
 }
 
 html.yhab-block-top :is(
+  .publicTabs > a.navLink[style*="background"],
   a[href*="/threads/913558/"],
   a[href*="/posts/10558247/"],
   a[href*="steamaccounts_market_bot"],
@@ -40,4 +41,15 @@ html.yhab-block-page :is(
   img[src*="scr.ms/nVkUBgD0l7FIC73C7X72s6lNK9yXlmIB.gif"]
 ) {
   display: none !important;
+}
+
+/* У новых баннеров YouHack display задан через !important. Поэтому
+   дополнительно схлопываем их контейнер, чтобы не оставалось пустого места. */
+html.yhab-block-page body .nodeList .nodeInfo.yhnHasAd .yhnAd {
+  visibility: hidden !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  max-width: 0 !important;
+  flex: 0 0 0 !important;
+  overflow: hidden !important;
 }

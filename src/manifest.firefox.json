@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouHack AdBlock",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "description": "Блокирует рекламу на YouHack с отдельными настройками зон.",
   "permissions": [
     "storage",

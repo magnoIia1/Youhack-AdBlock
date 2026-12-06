@@ -9,8 +9,8 @@
 
   const selectors = {
     side: ".kosim1,.kosim2,img[src*='/pic/TRUMP-LEFT.gif'],img[src*='/pic/TRUMP-RIGHT.gif']",
-    top: "a[href*='/threads/913558/'],a[href*='/posts/10558247/'],a[href*='steamaccounts_market_bot'],a[href*='utm_source=yhheader']",
-    page: ".mobyaza,.yhAdvertisingSection,iframe[title*='Рекламный баннер' i],[role='region'][aria-label='Реклама' i],.siropuAds,ins.adsbygoogle,[id^='nodeDescription-'] a > img"
+    top: ".publicTabs > a.navLink[style*='background'],a[href*='/threads/913558/'],a[href*='/posts/10558247/'],a[href*='steamaccounts_market_bot'],a[href*='utm_source=yhheader']",
+    page: ".mobyaza,.yhAdvertisingSection,iframe[title*='Рекламный баннер' i],[role='region'][aria-label='Реклама' i],.siropuAds,ins.adsbygoogle,.yhnAd,[id^='nodeDescription-'] a > img"
   };
 
   const root = document.documentElement;

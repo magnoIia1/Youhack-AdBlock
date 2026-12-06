@@ -12,5 +12,7 @@
   { "id": 211, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "/pic/u2320.gif", "initiatorDomains": ["youhack.vip"], "resourceTypes": ["image"] } },
   { "id": 212, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "/pic/1111.jpg", "initiatorDomains": ["youhack.vip"], "resourceTypes": ["image"] } },
   { "id": 213, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "/stz/111.jpg", "initiatorDomains": ["youhack.vip"], "resourceTypes": ["image"] } },
-  { "id": 214, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "||scr.ms/nVkUBgD0l7FIC73C7X72s6lNK9yXlmIB.gif", "initiatorDomains": ["youhack.vip"], "resourceTypes": ["image"] } }
+  { "id": 214, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "||scr.ms/nVkUBgD0l7FIC73C7X72s6lNK9yXlmIB.gif", "initiatorDomains": ["youhack.vip"], "resourceTypes": ["image"] } },
+  { "id": 215, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "/stz/pYpPWN4.gif", "initiatorDomains": ["youhack.vip"], "resourceTypes": ["image"] } },
+  { "id": 216, "priority": 2, "action": { "type": "block" }, "condition": { "urlFilter": "/pic/150727.gif", "initiatorDomains": ["youhack.vip"], "resourceTypes": ["image"] } }
 ]
